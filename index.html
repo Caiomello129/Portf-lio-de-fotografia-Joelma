@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Fotografia - Joelma Fotografia</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Joelma Fotografias</h1>
+        <p>Arte em Cada Clique</p>
+        
+        <a href="https://wa.link/q29817" class="btn-contato-principal">Entre em Contato Comigo</a>
+    </header>
+    
+    <section id="sobre" class="container">
+        <div class="sobre-conteudo">
+            <img src="fest port/467697847_552160074104542_5460273023289303653_n.jpg" alt="Foto de Joelma" class="foto-perfil">
+            <div class="sobre-texto">
+                <h2>Quem é Ela?</h2>
+                <p>
+                    Sou Joelma, e há dois anos venho transformando momentos especiais em lembranças que ficam para sempre. A fotografia sempre foi mais do que um trabalho — é uma paixão que me permite contar histórias através de cada olhar, sorriso e detalhe.
+                    Atuo principalmente com fotografia de festas, ensaios infantis e aniversários, registrando desde a alegria contagiante das crianças até a emoção de celebrar novas fases da vida. Acredito que cada momento tem sua própria beleza, e meu objetivo é capturar essa essência com sensibilidade e autenticidade.
+                    Mais do que fotos, entrego memórias reais, cheias de amor, cor e sentimento.
+                    ✨ Joelma Fotografias — porque cada clique conta uma história.
+                </p>
+                <p>
+                    Especializada em Estúdio Infantil, Ensaios ao Ar Livre, Festas de Aniversário e Estúdio Adulto.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div id="filtros">
+        <button class="btn-filtro ativo" data-filtro="todos">Todos os Trabalhos</button>
+        <button class="btn-filtro" data-filtro="estudio-infantil">Estúdio Infantil</button>
+        <button class="btn-filtro" data-filtro="ar-livre">Ensaios ao Ar Livre</button>
+        <button class="btn-filtro" data-filtro="aniversario">Festas de Aniversário</button>
+        <button class="btn-filtro" data-filtro="estudio-adulto">Estúdio Adulto</button>
+    </div>
+
+    <section id="galeria">
+        <img src="fest port/IMG_0064.jpg" alt="Bebê no estúdio" data-full="fest port/IMG_0064.jpg" data-categoria="estudio-infantil" class="foto-miniatura">
+        <img src="fest port/IMG_7738-Aprimorado-NR.jpg" alt="Smash the Cake" data-full="fest port/IMG_7738-Aprimorado-NR.jpg" data-categoria="estudio-infantil" class="foto-miniatura">
+        
+        <img src="fest port/IMG_8513.jpg" alt="Praia" data-full="fest port/IMG_8513.jpg" data-categoria="ar-livre" class="foto-miniatura">
+        <img src="fest port/IMG_8627.jpg" alt="Praia" data-full="fest port/IMG_8627.jpg" data-categoria="ar-livre" class="foto-miniatura">
+        
+        <img src="fest port/IMG_3323.jpg" alt="Festa" data-full="fest port/IMG_3323.jpg" data-categoria="aniversario" class="foto-miniatura">
+        <img src="fest port/IMG_3326.jpg" alt="Parabéns em festa de aniversário" data-full="fest port/IMG_3326.jpg" data-categoria="aniversario" class="foto-miniatura">
+
+        <img src="fest port/IMG_9587.jpg" alt="Pessoa no estúdio adulto" data-full="fest port/IMG_9587.jpg" data-categoria="estudio-adulto" class="foto-miniatura">
+        <img src="fest port/IMG_9601.jpg" alt="Pessoa no estúdio adulto" data-full="fest port/IMG_9601.jpg" data-categoria="estudio-adulto" class="foto-miniatura">
+        
+    </section>
+
+    <section id="contato" class="container">
+        <h2>Pronto(a) para Eternizar seu Momento?</h2>
+        <a href="https://www.instagram.com/joelma.fotografias_/" class="btn-contato-final">Instagram</a>
+        <p class="whatsapp-info">Se preferir, mande uma mensagem pelo WhatsApp!</p>
+        <a href="https://wa.link/q29817" target="_blank" class="btn-contato-final whatsapp-btn">WhatsApp (Clique aqui!)</a>
+    </section>
+
+    <div id="lightbox" class="oculto">
+        <span class="fechar">&times;</span>
+        <img id="imagem-ampliada" src="" alt="Imagem Ampliada">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
